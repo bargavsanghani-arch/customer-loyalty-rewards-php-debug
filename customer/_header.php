@@ -1,0 +1,6 @@
+<?php
+require_once dirname(__DIR__).'/config/config.php'; customer_required();
+$current=basename($_SERVER['PHP_SELF']);
+?>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=e($pageTitle??'Customer account')?> — LoyalBox</title><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="../assets/css/style.css" rel="stylesheet"></head><body class="dashboard-bg">
+<nav class="navbar navbar-expand-lg navbar-dark topbar"><div class="container"><a class="navbar-brand brand" href="dashboard.php">LOYAL<span>BOX</span></a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="nav"><div class="navbar-nav ms-auto"><a class="nav-link" href="dashboard.php">Overview</a><a class="nav-link" href="redeem_code.php">Enter code</a><a class="nav-link" href="rewards.php">Rewards</a><a class="nav-link" href="history.php">History</a><a class="nav-link" href="../logout.php">Logout</a></div></div></div></nav><main class="container py-4"><?php show_flash(); ?>
